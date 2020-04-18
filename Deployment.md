@@ -1,4 +1,4 @@
-#: Deployment in Andoird :
+### : Deployment for iOS :
 
   ## Step: 1 Create a Developer Account
 
@@ -61,10 +61,62 @@
  ## Step: 8 Rollout Release to Publish Your App
     You’re almost done. The final step involves reviewing and rolling out your release after making sure you’ve taken care of everything else.
 
-    Before you review and rollout your release, make sure the store listing, content rating, and pricing and distribution sections of your app each have a green check mark next to them.
+    Before you review and rollout your release, make sure the store listing, content rating, and pricing and distribution sections of your app each have a green checkmark next to them.
 
     Once you’re sure you’ve filled out those details, select your app and navigate to ‘Release management’ – ‘App releases.’ Press ‘Edit release’ next to your desired release, and review it.
 
     Next, click on ‘Review’ to be taken to the ‘Review and rollout release’ screen. Here, you can see if there are any issues or warnings you might have missed out on.
 
     Finally, select ‘Confirm rollout.’ This will also publish your app to all users in your target countries on Google Play.
+
+
+###  : Deployment for iOS :
+
+
+
+  ## Code Signing: Create an iOS distribution provisioning profile and distribution certificate
+
+    1) First, add your Developer Program account to Xcode if you haven’t already. From the top menu, select Xcode, then choose Preferences.
+
+    2) Click on Accounts. In the bottom left corner of the window, press the + sign, then Add Apple ID….
+
+    3) Enter the Apple ID and password you use for the Apple Developer Program, then click Sign In.
+
+    4) Next, enable automatic signing. From the Project Editor, choose a target and select General.
+
+    5) Scroll down to the “Signing” section and click on the triangle icon to expand the settings.
+
+    6) Click on the box to Automatically manage to sign. Select your tea
+
+  ## GET AN APP STORE CONNECT ACCOUNT BY:
+    https://developer.apple.com/support/app-store-connect/#//apple_ref/doc/uid/TP40011225-CH25-SW1
+
+  ## ADD A NEW APP
+
+    In the App Store Connect dashboard, select My Apps.
+
+    Click on the + sign in the upper left-hand corner, then New App.
+
+    To create a new App Store Connect record, you’ll need these details: platform, app name, default language, bundle ID, and SKU. You can’t really change these details later, so be sure of what you enter.
+
+    Use keywords in your app name to optimize for discovery.
+
+    The bundle ID must be an exact match of the bundle identifier in your Xcode project Info.plist file (in the target’s General > Identity section).
+
+    The SKU is not visible to users and is up to you to set. It can be an identifier you use in your company or something else that is meaningful for you. Acceptable characters include letters, numbers, hyphens, periods, and underscores, and it must begin with a letter or number.
+
+  ## Archive and upload your app using Xcode
+
+    In Xcode, select Generic iOS Device as the deployment target.
+
+    Choose Product from the top menu and click on Archive.
+
+    The Xcode Organizer will launch, displaying any archives you’ve created in the past.
+
+    Make sure the current build is selected and click on Upload to App Store in the right-hand panel.
+
+    Select your credentials and click Choose.
+
+    In the next window that appears, click on Upload in the bottom right-hand corner.
+
+    A success message will appear when the upload has completed. Click Done.
