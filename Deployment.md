@@ -1,4 +1,4 @@
-### : Deployment for iOS :
+### : Deployment for Android :
 
   ## Step: 1 Create a Developer Account
 
